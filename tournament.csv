@@ -1,0 +1,4 @@
+opponent,spec,games,wins,draws,losses,score_pct,avg_plies,time_per_move_s,wall_time_min
+Random,random,100,100,0,0,100.0,27.6,0.2,3.8
+Heuristic,heuristic,100,100,0,0,100.0,30.1,0.2,4.3
+"Baseline(material, no QS)",baseline,100,93,3,4,94.5,94.2,0.2,13.8

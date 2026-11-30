@@ -1,0 +1,16 @@
+variant,depth,avg_nodes,avg_time_s,max_time_s,branching_factor,nodes_vs_minimax
+Minimax,2,1097,0.035,0.067,,100.0%
+Minimax,3,41985,1.481,3.574,38.3,100.0%
+Minimax,4,1549246,50.738,140.101,36.9,100.0%
+Alpha-beta,2,388,0.014,0.038,,35.4%
+Alpha-beta,3,6021,0.204,0.632,15.5,14.3%
+Alpha-beta,4,81812,2.932,12.617,13.6,5.3%
+Alpha-beta,5,1384810,49.888,228.116,16.9,—
+Alpha-beta + ordering,2,109,0.005,0.008,,9.9%
+Alpha-beta + ordering,3,1299,0.044,0.078,11.9,3.1%
+Alpha-beta + ordering,4,5159,0.239,0.354,4.0,0.3%
+Alpha-beta + ordering,5,54364,2.139,3.566,10.5,—
+Alpha-beta + ordering + TT + ID,2,145,0.006,0.011,,13.2%
+Alpha-beta + ordering + TT + ID,3,1432,0.053,0.094,9.9,3.4%
+Alpha-beta + ordering + TT + ID,4,5367,0.247,0.446,3.7,0.3%
+Alpha-beta + ordering + TT + ID,5,42576,1.724,2.863,7.9,—

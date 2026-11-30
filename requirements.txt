@@ -1,0 +1,4 @@
+chess>=1.10
+matplotlib>=3.7
+flask>=3.0
+pytest>=7.0

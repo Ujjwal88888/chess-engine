@@ -1,0 +1,91 @@
+variant,depth,position,move,score_cp,nodes,time_s
+Minimax,2,Start position,Nf3,0,420,0.0132
+Minimax,2,Italian game,Nc3,-50,1183,0.0414
+Minimax,2,Queen's Gambit Declined,dxc4,-225,1210,0.0387
+Minimax,2,Sicilian middlegame,Nxc6,70,1479,0.0456
+Minimax,2,Kiwipete (tactical),Bxa6,70,2087,0.067
+Minimax,2,Rook endgame,Rxf4+,70,205,0.0052
+Minimax,3,Start position,Nf3,50,9322,0.2775
+Minimax,3,Italian game,Bd5,135,38322,1.2547
+Minimax,3,Queen's Gambit Declined,dxc4,120,38356,1.3432
+Minimax,3,Sicilian middlegame,Bb5,295,62945,2.3596
+Minimax,3,Kiwipete (tactical),Bxa6,400,99949,3.5743
+Minimax,3,Rook endgame,Rxf4+,110,3017,0.0758
+Minimax,4,Start position,Nf3,0,206603,6.9195
+Minimax,4,Italian game,Bb5,-70,1310831,43.5642
+Minimax,4,Queen's Gambit Declined,dxc4,-225,1430538,46.3881
+Minimax,4,Sicilian middlegame,Bb5,50,2115698,66.2649
+Minimax,4,Kiwipete (tactical),Bxa6,50,4185552,140.1007
+Minimax,4,Rook endgame,Rxf4+,-20,46255,1.1913
+Alpha-beta,2,Start position,Nf3,0,83,0.0029
+Alpha-beta,2,Italian game,Nc3,-50,554,0.0229
+Alpha-beta,2,Queen's Gambit Declined,dxc4,-225,303,0.0102
+Alpha-beta,2,Sicilian middlegame,Nxc6,70,160,0.0059
+Alpha-beta,2,Kiwipete (tactical),Bxa6,70,1178,0.0384
+Alpha-beta,2,Rook endgame,Rxf4+,70,51,0.0016
+Alpha-beta,3,Start position,Nf3,50,777,0.0245
+Alpha-beta,3,Italian game,Bd5,135,3036,0.1033
+Alpha-beta,3,Queen's Gambit Declined,dxc4,120,3758,0.1372
+Alpha-beta,3,Sicilian middlegame,Bb5,295,9773,0.3165
+Alpha-beta,3,Kiwipete (tactical),Bxa6,400,18394,0.6318
+Alpha-beta,3,Rook endgame,Rxf4+,110,390,0.0105
+Alpha-beta,4,Start position,Nf3,0,3154,0.1074
+Alpha-beta,4,Italian game,Bb5,-70,36918,1.2107
+Alpha-beta,4,Queen's Gambit Declined,dxc4,-225,53621,2.0528
+Alpha-beta,4,Sicilian middlegame,Bb5,50,37440,1.4898
+Alpha-beta,4,Kiwipete (tactical),Bxa6,50,355549,12.617
+Alpha-beta,4,Rook endgame,Rxf4+,-20,4190,0.1153
+Alpha-beta,5,Start position,e4,70,39883,1.3332
+Alpha-beta,5,Italian game,Nc3,130,468616,16.5237
+Alpha-beta,5,Queen's Gambit Declined,dxc4,115,394336,14.1688
+Alpha-beta,5,Sicilian middlegame,Bb5,245,1064106,38.238
+Alpha-beta,5,Kiwipete (tactical),dxe6,315,6307612,228.116
+Alpha-beta,5,Rook endgame,Rxf4+,90,34308,0.9498
+Alpha-beta + ordering,2,Start position,Nf3,0,79,0.0031
+Alpha-beta + ordering,2,Italian game,Nc3,-50,206,0.0079
+Alpha-beta + ordering,2,Queen's Gambit Declined,dxc4,-225,98,0.0046
+Alpha-beta + ordering,2,Sicilian middlegame,Nxc6,70,115,0.0053
+Alpha-beta + ordering,2,Kiwipete (tactical),Bxa6,70,131,0.0075
+Alpha-beta + ordering,2,Rook endgame,Rxf4+,70,29,0.0013
+Alpha-beta + ordering,3,Start position,Nf3,50,628,0.0208
+Alpha-beta + ordering,3,Italian game,Bd5,135,1570,0.0556
+Alpha-beta + ordering,3,Queen's Gambit Declined,dxc4,120,1018,0.0345
+Alpha-beta + ordering,3,Sicilian middlegame,Bb5,295,1930,0.0647
+Alpha-beta + ordering,3,Kiwipete (tactical),Bxa6,400,2305,0.0781
+Alpha-beta + ordering,3,Rook endgame,Rxf4+,110,343,0.0094
+Alpha-beta + ordering,4,Start position,Nf3,0,2301,0.0864
+Alpha-beta + ordering,4,Italian game,Bb5,-70,7366,0.3188
+Alpha-beta + ordering,4,Queen's Gambit Declined,dxc4,-225,7784,0.3309
+Alpha-beta + ordering,4,Sicilian middlegame,Bb5,50,6001,0.2965
+Alpha-beta + ordering,4,Kiwipete (tactical),Bxa6,50,6267,0.3544
+Alpha-beta + ordering,4,Rook endgame,Rxf4+,-20,1238,0.0444
+Alpha-beta + ordering,5,Start position,e4,70,24132,0.9135
+Alpha-beta + ordering,5,Italian game,Nc3,130,87849,3.5658
+Alpha-beta + ordering,5,Queen's Gambit Declined,dxc4,115,35775,1.4361
+Alpha-beta + ordering,5,Sicilian middlegame,Bb5,245,86536,3.1722
+Alpha-beta + ordering,5,Kiwipete (tactical),dxe6,315,83047,3.463
+Alpha-beta + ordering,5,Rook endgame,Rxf4+,90,8846,0.2846
+Alpha-beta + ordering + TT + ID,2,Start position,Nf3,0,84,0.0035
+Alpha-beta + ordering + TT + ID,2,Italian game,Nc3,-50,239,0.0095
+Alpha-beta + ordering + TT + ID,2,Queen's Gambit Declined,dxc4,-225,129,0.0058
+Alpha-beta + ordering + TT + ID,2,Sicilian middlegame,Nxc6,70,158,0.0068
+Alpha-beta + ordering + TT + ID,2,Kiwipete (tactical),Bxa6,70,217,0.0108
+Alpha-beta + ordering + TT + ID,2,Rook endgame,Rxf4+,70,43,0.0018
+Alpha-beta + ordering + TT + ID,3,Start position,Nf3,50,617,0.022
+Alpha-beta + ordering + TT + ID,3,Italian game,Bd5,135,1836,0.0709
+Alpha-beta + ordering + TT + ID,3,Queen's Gambit Declined,dxc4,120,1147,0.0426
+Alpha-beta + ordering + TT + ID,3,Sicilian middlegame,Bb5,295,2088,0.0748
+Alpha-beta + ordering + TT + ID,3,Kiwipete (tactical),Bxa6,400,2522,0.0939
+Alpha-beta + ordering + TT + ID,3,Rook endgame,Rxf4+,110,386,0.0125
+Alpha-beta + ordering + TT + ID,4,Start position,Nf3,0,1938,0.0925
+Alpha-beta + ordering + TT + ID,4,Italian game,Bb5,-70,6664,0.2974
+Alpha-beta + ordering + TT + ID,4,Queen's Gambit Declined,dxc4,-225,7330,0.319
+Alpha-beta + ordering + TT + ID,4,Sicilian middlegame,Bb5,50,6101,0.2686
+Alpha-beta + ordering + TT + ID,4,Kiwipete (tactical),Bxa6,50,8518,0.446
+Alpha-beta + ordering + TT + ID,4,Rook endgame,Rxf4+,-20,1654,0.0566
+Alpha-beta + ordering + TT + ID,5,Start position,e4,70,18735,0.7664
+Alpha-beta + ordering + TT + ID,5,Italian game,Nc3,130,61759,2.6247
+Alpha-beta + ordering + TT + ID,5,Queen's Gambit Declined,dxc4,115,34295,1.3746
+Alpha-beta + ordering + TT + ID,5,Sicilian middlegame,Bb5,245,64975,2.5036
+Alpha-beta + ordering + TT + ID,5,Kiwipete (tactical),dxe6,315,68826,2.8626
+Alpha-beta + ordering + TT + ID,5,Rook endgame,Rxf4+,90,6869,0.214

@@ -1,0 +1,5 @@
+configuration,time_limit_s,avg_depth,min_depth,max_depth,avg_nodes
+Alpha-beta (ID only),2.0,4,3,5,46732
++ move ordering,2.0,4.67,4,6,45706
++ transposition table,2.0,4.83,4,7,46890
++ quiescence (final engine),2.0,4.83,4,7,69568
